@@ -32,4 +32,22 @@ public class DeveloperTest {
     public void getGithubId_returns_correct_githubId(){
         assertEquals("2818973981", Developer.getGithubId());
     }
+
+
+    @Test
+    public void getTeam_returns_team_with_correct_name() {
+        Team  t = Developer.getTeam();
+        assertEquals("f25-07", t.getName());
+    }
+
+    @Test
+    public void getTeam_returns_team_with_correct_members() {
+        Team  t = Developer.getTeam();
+        assertTrue(t.getMembers().contains("Jakinda"),"Team should contain Jakinda");
+        assertTrue(t.getMembers().contains("Evelyn"),"Team should contain Evelyn");
+        assertTrue(t.getMembers().contains("Matthew"),"Team should contain Matthew");
+        assertTrue(t.getMembers().contains("Ian"),"Team should contain Ian");
+        assertTrue(t.getMembers().contains("Yuchao"),"Team should contain Yuchao");
+        assertTrue(t.getMembers().contains("Arman"),"Team should contain Arman");
+    }
 }

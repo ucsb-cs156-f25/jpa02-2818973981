@@ -16,10 +16,6 @@ public class Developer {
      */
 
     public static String getName() {
-        // TODO: Change this to your name
-        // You may use just the name that is used on <https://bit.ly/cs156-f25-teams>
-        // i.e. your first name, or your first and initial of last name
-
         return "Sicheng X.";
     }
 
@@ -39,14 +35,13 @@ public class Developer {
      */
     
     public static Team getTeam() {
-        // TODO: Change this to your team name
-        Team team = new Team("f25-xx");
-        team.addMember("Alice");
-        team.addMember("Bob");
-        team.addMember("Chris G.");
-        team.addMember("Danny");
-        team.addMember("Eve");
-        team.addMember("Frances");
+        Team team = new Team("f25-07");
+        team.addMember("Jakinda");
+        team.addMember("Evelyn");
+        team.addMember("Matthew");
+        team.addMember("Ian");
+        team.addMember("Yuchao");
+        team.addMember("Arman");
         return team;
     }
 }

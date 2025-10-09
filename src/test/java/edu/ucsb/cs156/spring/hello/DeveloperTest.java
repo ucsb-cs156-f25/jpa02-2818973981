@@ -45,9 +45,9 @@ public class DeveloperTest {
         Team  t = Developer.getTeam();
         assertTrue(t.getMembers().contains("JAKINDA"),"Team should contain JAKINDA");
         assertTrue(t.getMembers().contains("SICHENG"),"Team should contain SICHENG");
-        assertTrue(t.getMembers().contains("MATT A."),"Team should contain MATT A.");
-        assertTrue(t.getMembers().contains("IAN I."),"Team should contain IAN I.");
+        assertTrue(t.getMembers().contains("MATT ARTHUR"),"Team should contain MATT ARTHUR");
+        assertTrue(t.getMembers().contains("IAN KENTO IZUKA"),"Team should contain IAN KENTO IZUKA");
         assertTrue(t.getMembers().contains("YUCHAO"),"Team should contain YUCHAO");
-        assertTrue(t.getMembers().contains("ARMAN E."),"Team should contain ARMAN E.");
+        assertTrue(t.getMembers().contains("ARMAN EHSAN"),"Team should contain ARMAN EHSAN");
     }
 }

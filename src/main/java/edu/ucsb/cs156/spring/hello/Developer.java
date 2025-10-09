@@ -38,10 +38,10 @@ public class Developer {
         Team team = new Team("f25-07");
         team.addMember("JAKINDA");
         team.addMember("SICHENG");
-        team.addMember("MATT A.");
-        team.addMember("IAN I.");
+        team.addMember("MATT ARTHUR");
+        team.addMember("IAN KENTO IZUKA");
         team.addMember("YUCHAO");
-        team.addMember("ARMAN E.");
+        team.addMember("ARMAN EHSAN");
         return team;
     }
 }
